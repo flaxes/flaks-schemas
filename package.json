@@ -1,0 +1,31 @@
+{
+    "name": "flaks-schemas",
+    "version": "1.0.9",
+    "description": "All in one schemas for Joi",
+    "type": "commonjs",
+    "scripts": {
+        "build": "tsc"
+    },
+    "keywords": [
+        "joi",
+        "validation",
+        "schema",
+        "flaks"
+    ],
+    "author": "Flaks",
+    "license": "MIT",
+    "main": "index.js",
+    "files": [
+        "lib/**/*",
+        "types/**/*",
+        "index.js",
+        "index.d.ts"
+    ],
+    "dependencies": {
+        "joi": "^18.0.1"
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.12",
+        "typescript": "^7.0.2"
+    }
+}
