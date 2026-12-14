@@ -1,3 +1,1 @@
-declare const FlaksSchemas: typeof import("./types");
-
-export = FlaksSchemas;
+export * from './types';
