@@ -1,1 +1,3 @@
-export * from './types';
+import "./types/custom-joi";
+
+export * from "./types";

@@ -1,4 +1,4 @@
-import joi from "joi";
+import Joi = require("joi");
 
 declare module "joi" {
     interface ArraySchema<TSchema = any[]> {
@@ -6,4 +6,4 @@ declare module "joi" {
     }
 }
 
-export = joi;
+export = Joi;

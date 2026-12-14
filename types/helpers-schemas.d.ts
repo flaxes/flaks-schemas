@@ -35,9 +35,11 @@ declare const h: {
     numberPositiveSchemaRequired: joi.NumberSchema<number>;
     numberPositiveMax1kSchema: joi.NumberSchema<number>;
     numberPositiveMax100Schema: joi.NumberSchema<number>;
+    string100Schema: joi.StringSchema<string>;
     string50Schema: joi.StringSchema<string>;
     stringSchema: joi.StringSchema<string>;
     stringTinyTextSchema: joi.StringSchema<string>;
+    string100SchemaRequired: joi.StringSchema<string>;
     string50SchemaRequired: joi.StringSchema<string>;
     string50SchemaEmpty: joi.StringSchema<string>;
     stringTextSchema: joi.StringSchema<string>;

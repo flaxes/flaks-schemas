@@ -1,4 +1,4 @@
-export declare var joi: import("joi").Root;
+export declare var joi: typeof import('./custom-joi');
 export declare var timeSchema: import("joi").StringSchema<string>;
 export declare var timeFilter: import("joi").AlternativesSchema<any>;
 export declare var dateFilter: import("joi").AlternativesSchema<any>;
@@ -27,9 +27,11 @@ export declare var h: {
     numberPositiveSchemaRequired: import("joi").NumberSchema<number>;
     numberPositiveMax1kSchema: import("joi").NumberSchema<number>;
     numberPositiveMax100Schema: import("joi").NumberSchema<number>;
+    string100Schema: import("joi").StringSchema<string>;
     string50Schema: import("joi").StringSchema<string>;
     stringSchema: import("joi").StringSchema<string>;
     stringTinyTextSchema: import("joi").StringSchema<string>;
+    string100SchemaRequired: import("joi").StringSchema<string>;
     string50SchemaRequired: import("joi").StringSchema<string>;
     string50SchemaEmpty: import("joi").StringSchema<string>;
     stringTextSchema: import("joi").StringSchema<string>;
